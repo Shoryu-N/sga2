@@ -57,3 +57,12 @@ Connects the local repository to the remote GitHub repository.
 
 20. git push -u origin main
 Pushes the local main branch to GitHub and sets upstream tracking.
+
+21. git add git_commands.txt
+Stages the git_commands file.
+
+22. git commit -m "add git_commands file"
+Commits git_commands file for the step 6.
+
+23. git commit -m "fix git_commands file"
+Fix git_commands file to add commands.
