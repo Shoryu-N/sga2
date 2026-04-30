@@ -1,0 +1,59 @@
+1. git init -b main
+Initializes a new Git repository and sets the default branch to main.
+
+2. git add .
+Stages all new and modified files for the next commit.
+
+3. git commit -m "Initial commit: add index and about pages"
+Creates the first commit containing the initial project files.
+
+4. git add index.html
+Stages the modified index.html file for commit.
+
+5. git commit -m "Update index page with project description"
+Creates a second commit after updating the home page.
+
+6. git branch feature
+Creates a new branch named feature.
+
+7. git checkout feature
+Switches from the current branch to the feature branch.
+
+8. git add about.html
+Stages the modified about.html file.
+
+9. git commit -m "Add feature branch content to about page"
+Commits the changes made in the feature branch.
+
+10. git checkout main
+Switches back to the main branch.
+
+11. git merge --no-ff feature -m "Merge feature branch into main"
+Merges the feature branch into main and preserves a visible merge commit.
+
+12. git log --oneline --graph --all
+Displays the commit history in a compact graph format across all branches.
+
+13. touch .gitignore
+Creates a .gitignore file in the repository.
+
+14. git add .gitignore
+Stages the .gitignore file.
+
+15. git commit -m "Add .gitignore for log files and temp folder"
+Commits the ignore rules for unwanted files and folders.
+
+16. git commit -m "Add temporary change for undo demonstration"
+Creates an extra commit to demonstrate undoing the latest change.
+
+17. git revert --no-edit HEAD
+Reverses the most recent commit while preserving the commit history.
+
+18. git status
+Shows the current working tree status.
+
+19. git remote add origin https://github.com/Shoryu_N/sga.git
+Connects the local repository to the remote GitHub repository.
+
+20. git push -u origin main
+Pushes the local main branch to GitHub and sets upstream tracking.
